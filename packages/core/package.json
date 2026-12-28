@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "acorn": "^8.14.1",
-    "semver": "^7.7.2",
+    "semver": "^7.8.6",
     "tar": "^7.5.22"
   },
   "license": "MIT",
